@@ -1,20 +1,68 @@
 # SeekerLens — Pocket Token Scanner for Solana Mobile
 
-> **Data by CoinGecko API** | Hackathon Long Tail (CoinGecko API x Superteam Solana)
+> **Data by CoinGecko API** | Long Tail — CoinGecko API × Superteam Solana Hackathon
 
-## Descricao
-App Android nativo (Expo/React Native + Solana Mobile Wallet Adapter) conectado a um backend proxy na Vercel para proteger a COINGECKO_API_KEY fora do APK.
+[English](#english) • [Español](#español) • [Português Brasileiro](#português-brasileiro)
 
-## O que e novo desde 01/12/2026
-- Projeto criado integralmente para o Hackathon Long Tail (janela 01/12/2026 a 15/12/2026).
+---
 
-## How CoinGecko API is used
-Backend proxy na Vercel consome /onchain/simple/networks/solana/token_price/{addrs} com x-cg-pro-api-key segura no servidor.
+## English
 
-## How Solana is used
-Conexao nativa de carteira via Mobile Wallet Adapter (MWA) / Seeker Connect + leitura de tokens SPL.
+### Overview
+Native Android token scanner (Solana Mobile Wallet Adapter) backed by a secure serverless proxy keeping COINGECKO_API_KEY off the APK.
 
-## Setup local
+### What is new since Dec 1, 2026
+- Built from scratch for the Long Tail Solana Hackathon (Dec 1 – Dec 15, 2026).
+- Trilingual interface (**English / Español / Português Brasileiro**).
+
+### How CoinGecko API is used
+- Consumes CoinGecko Pro/Analyst On-Chain API (`/onchain/networks/solana/...`) via server-side route handler with `x-cg-pro-api-key` stored strictly in environment variables.
+
+### How Solana is used
+- Queries live Solana SPL tokens, DEX pools, and on-chain metrics.
+
+### Setup
+1. Copy `.env.example` to `.env.local` and set `COINGECKO_API_KEY`.
+2. Run `npm install` and `npm run dev`.
+
+---
+
+## Español
+
+### Descripción
+Escáner nativo Android de tokens (Solana Mobile Wallet Adapter) respaldado por un proxy seguro que mantiene COINGECKO_API_KEY fuera del APK.
+
+### Novedades desde el 01/12/2026
+- Desarrollado íntegramente para el Hackathon Long Tail de Solana (01/12 – 15/12/2026).
+- Interfaz trilingüe (**English / Español / Português Brasileiro**).
+
+### Cómo se usa la API de CoinGecko
+- Consume la API On-Chain de CoinGecko (`/onchain/networks/solana/...`) desde el servidor usando `x-cg-pro-api-key` en variables de entorno.
+
+### Cómo se usa Solana
+- Consulta tokens SPL, pools DEX y métricas on-chain de la red Solana.
+
+### Instalación
+1. Copia `.env.example` a `.env.local` y configura `COINGECKO_API_KEY`.
+2. Ejecuta `npm install` y `npm run dev`.
+
+---
+
+## Português Brasileiro
+
+### Descrição
+Scanner Android nativo de tokens (Solana Mobile Wallet Adapter) com proxy seguro mantendo COINGECKO_API_KEY fora do APK.
+
+### O que é novo desde 01/12/2026
+- Criado integralmente para o Hackathon Long Tail na Solana (01/12 – 15/12/2026).
+- Interface trilíngue (**English / Español / Português Brasileiro**).
+
+### Como a CoinGecko API é usada
+- Consome os endpoints On-Chain da CoinGecko (`/onchain/networks/solana/...`) no servidor com `x-cg-pro-api-key` protegida em variável de ambiente.
+
+### Como a Solana é usada
+- Consulta tokens SPL, pools DEX e métricas on-chain reais da rede Solana.
+
+### Configuração
 1. Copie `.env.example` para `.env.local` e preencha `COINGECKO_API_KEY`.
-2. Instale dependencias: `npm install`
-3. Rode localmente: `npm run dev`
+2. Execute `npm install` e `npm run dev`.
