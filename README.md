@@ -1,4 +1,4 @@
-# Pocket Token Scanner (Seeker Android + Proxy Vercel)
+# SeekerLens — Pocket Token Scanner for Solana Mobile
 
 > **Data by CoinGecko API** | Hackathon Long Tail (CoinGecko API x Superteam Solana)
 
